@@ -8,6 +8,8 @@ The barista responds, "I'm sorry, monsieur. We're out of milk. Would you like it
 
 A man walks up to a solipsist and repeatedly pummels him. "Why are you hitting yourself?!"
 
+Which kinds of people don't have a magnetic personality? People with no sense of irony.
+
 ## Tech. Jokes
 
 1. How many programmers does it take to change a light bulb?
@@ -97,5 +99,11 @@ Buddha closes his eye. "The first noble truth is that you should never call a 35
 
 12. I was halfway through the khoya paneer when I called the waiter over and said, “Bhai, I’ve been digging through this gravy for five minutes. Where’s the paneer?”
     He nodded calmly and said, “Sir, the dish is called khoya paneer."
+
+13. What virus did Gautam Budh have? Karuna virus.
+
+14. Deva o deva, deva o deva, tumse badkar kaun ....? Tumhara baap.
+
+15. What does a bald Muslim man want most? Iqbal.
 
 
